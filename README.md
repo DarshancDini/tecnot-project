@@ -1,1 +1,2 @@
 # tecnot-project
+A modern E-Commerce Dashboard built with React 18 using functional components and React Hooks. The application features product browsing, cart management with Context API, client-side routing, API integration, and a clean, modular architecture focused on performance, scalability, and maintainability. Optional enhancements include TypeScript, Tailwind CSS, Redux Toolkit/Zustand, TanStack Query, and advanced UX features such as pagination, infinite scrolling, and lazy loading
